@@ -30,9 +30,8 @@ export function Footer() {
               <Building2 className="h-6 w-6" />
             </span>
             <span className="flex flex-col leading-tight">
-              <span className="text-lg font-bold tracking-tight text-white">Anadolu</span>
+              <span className="text-lg font-bold tracking-tight text-white">Leyal</span>
               <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-                Gayrimenkul
               </span>
             </span>
           </Link>
@@ -105,7 +104,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <Container className="flex flex-col items-center justify-between gap-3 py-6 text-xs text-white/50 sm:flex-row">
           <p>
-            © {year} Anadolu Gayrimenkul. {t("rights")}
+            © {year} Leyal. {t("rights")}
           </p>
           <div className="flex items-center gap-6">
             <Link href="/contact" className="transition-colors hover:text-gold">
