@@ -29,7 +29,7 @@ export const blogPosts: BlogPost[] = [
     category: "guide",
     image:
       "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop",
-    author: "Anadolu Gayrimenkul",
+    author: "Leyal",
     readMinutes: 6,
     publishedAt: "2026-05-25",
   },
@@ -61,7 +61,7 @@ export const blogPosts: BlogPost[] = [
     category: "market",
     image:
       "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=1600&auto=format&fit=crop",
-    author: "Anadolu Gayrimenkul",
+    author: "Leyal",
     readMinutes: 8,
     publishedAt: "2026-05-15",
   },
@@ -93,7 +93,7 @@ export const blogPosts: BlogPost[] = [
     category: "investment",
     image:
       "https://images.unsplash.com/photo-1554469384-e58fac16e23a?q=80&w=1600&auto=format&fit=crop",
-    author: "Anadolu Gayrimenkul",
+    author: "Leyal",
     readMinutes: 5,
     publishedAt: "2026-04-30",
   },
@@ -125,7 +125,7 @@ export const blogPosts: BlogPost[] = [
     category: "investment",
     image:
       "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1600&auto=format&fit=crop",
-    author: "Anadolu Gayrimenkul",
+    author: "Leyal",
     readMinutes: 7,
     publishedAt: "2026-04-10",
   },
@@ -157,7 +157,7 @@ export const blogPosts: BlogPost[] = [
     category: "guide",
     image:
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop",
-    author: "Anadolu Gayrimenkul",
+    author: "Leyal",
     readMinutes: 5,
     publishedAt: "2026-03-22",
   },
@@ -189,7 +189,7 @@ export const blogPosts: BlogPost[] = [
     category: "guide",
     image:
       "https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1600&auto=format&fit=crop",
-    author: "Anadolu Gayrimenkul",
+    author: "Leyal",
     readMinutes: 4,
     publishedAt: "2026-02-18",
   },

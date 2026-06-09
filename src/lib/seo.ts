@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: "Anadolu Gayrimenkul",
-  url: "https://www.anadolugayrimenkul.com",
+  name: "Leyal",
+  url: "https://www.leyal.com",
   ogImage:
     "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1200&auto=format&fit=crop",
   phone: "+905001234567",
-  email: "info@anadolugayrimenkul.com",
+  email: "info@leyal.com",
   address: {
     streetAddress: "Levent Mahallesi, Büyükdere Caddesi No:201",
     addressLocality: "Şişli / İstanbul",

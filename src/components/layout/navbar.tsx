@@ -55,10 +55,7 @@ export function Navbar() {
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-lg font-bold tracking-tight text-foreground">
-              Anadolu
-            </span>
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-              Gayrimenkul
+              Leyal
             </span>
           </span>
         </Link>

@@ -1,8 +1,8 @@
 nav http://localhost:3001/tr
-wait-for text=Anadolu
+wait-for text=Leyal
 screenshot
 nav http://localhost:3001/ar
-wait-for text=الأناضول
+wait-for text=Leyal
 screenshot
 nav http://localhost:3001/tr/properties
 wait-for text=İlanlar

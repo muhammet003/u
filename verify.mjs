@@ -25,8 +25,8 @@ async function shot(url, name, waitText) {
   console.log(`${name}: dir=${dir} lang=${lang}`);
 }
 
-await shot("http://localhost:3001/tr", "01-tr-home.png", "Anadolu");
-await shot("http://localhost:3001/ar", "02-ar-home.png", "الأناضول");
+await shot("http://localhost:3001/tr", "01-tr-home.png", "Leyal");
+await shot("http://localhost:3001/ar", "02-ar-home.png", "Leyal");
 await shot("http://localhost:3001/tr/properties", "03-tr-properties.png");
 
 // dark mode toggle test
