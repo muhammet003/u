@@ -1,0 +1,381 @@
+{
+  "Metadata": {
+    "siteName": "Anadolu Gayrimenkul",
+    "title": "Anadolu Gayrimenkul | Türkiye'de Emlak ve Yatırım",
+    "description": "Türkiye genelinde konut, ticari, arsa ve yatırımlık gayrimenkul fırsatları. Güvenilir danışmanlık ile hayalinizdeki mülke ulaşın."
+  },
+  "Nav": {
+    "home": "Ana Sayfa",
+    "properties": "İlanlar",
+    "land": "Arsalar",
+    "about": "Hakkımızda",
+    "services": "Hizmetlerimiz",
+    "blog": "Blog",
+    "contact": "İletişim",
+    "menu": "Menü",
+    "close": "Kapat",
+    "getInTouch": "Bize Ulaşın"
+  },
+  "Common": {
+    "viewAll": "Tümünü Gör",
+    "viewDetails": "Detayları Gör",
+    "readMore": "Devamını Oku",
+    "learnMore": "Daha Fazla Bilgi",
+    "contactUs": "Bizimle İletişime Geçin",
+    "callNow": "Hemen Arayın",
+    "whatsapp": "WhatsApp'tan Yazın",
+    "search": "Ara",
+    "filters": "Filtreler",
+    "all": "Tümü",
+    "currency": "₺",
+    "perSquareMeter": "m² fiyatı",
+    "rooms": "Oda",
+    "bathrooms": "Banyo",
+    "area": "Alan",
+    "city": "Şehir",
+    "priceRange": "Fiyat Aralığı",
+    "propertyType": "Emlak Türü",
+    "status": "Durum",
+    "new": "Sıfır",
+    "resale": "İkinci El",
+    "min": "Min",
+    "max": "Maks",
+    "apply": "Uygula",
+    "reset": "Sıfırla",
+    "loading": "Yükleniyor...",
+    "noResults": "Aramanızla eşleşen sonuç bulunamadı.",
+    "share": "Paylaş",
+    "featured": "Öne Çıkan",
+    "forSale": "Satılık",
+    "investment": "Yatırımlık",
+    "perM2": "m²",
+    "send": "Gönder",
+    "fullName": "Ad Soyad",
+    "emailAddress": "E-posta Adresi",
+    "phoneNumber": "Telefon Numarası",
+    "message": "Mesajınız",
+    "submit": "Gönder",
+    "sending": "Gönderiliyor...",
+    "successMessage": "Mesajınız için teşekkürler! Ekibimiz en kısa sürede sizinle iletişime geçecek.",
+    "errorMessage": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+    "required": "Bu alan zorunludur",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin",
+    "minLength": "En az {count} karakter giriniz",
+    "backToList": "Listeye Dön",
+    "address": "Adres",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "openingHours": "Çalışma Saatleri",
+    "follow": "Bizi Takip Edin"
+  },
+  "Theme": {
+    "light": "Aydınlık Mod",
+    "dark": "Karanlık Mod",
+    "toggle": "Temayı Değiştir"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Türkiye'nin Güvenilir Gayrimenkul Danışmanı",
+      "title": "Türkiye'de Hayalinizdeki Mülkü Bulun",
+      "subtitle": "Konut, ticari, arsa ve yatırımlık gayrimenkulde uçtan uca danışmanlık. İstanbul'dan Antalya'ya, doğru mülkü sizin için buluyoruz.",
+      "ctaPrimary": "İlanları Keşfedin",
+      "ctaSecondary": "Bize Ulaşın",
+      "searchPlaceholder": "Şehir, bölge veya proje adı ile arayın...",
+      "stat1Value": "12+",
+      "stat1Label": "Yıllık Tecrübe",
+      "stat2Value": "850+",
+      "stat2Label": "Tamamlanan İşlem",
+      "stat3Value": "30+",
+      "stat3Label": "Şehirde Portföy",
+      "stat4Value": "%98",
+      "stat4Label": "Memnun Müşteri"
+    },
+    "intro": {
+      "eyebrow": "Hakkımızda",
+      "title": "On Yılı Aşkın Süredir Türkiye'de Güvenilir Emlak Ortağınız",
+      "text": "Anadolu Gayrimenkul olarak; konut, ticari, arsa ve yatırım amaçlı gayrimenkul alanlarında uzmanlaşmış bir ekiple hizmet veriyoruz. Yerel pazar bilgimiz ve uluslararası standartlardaki danışmanlık anlayışımızla, Türkiye'de mülk sahibi olmak isteyen herkese şeffaf ve güvenilir bir deneyim sunuyoruz.",
+      "point1Title": "Doğrulanmış İlanlar",
+      "point1Text": "Tüm mülkler yasal ve fiziksel olarak titizlikle incelenir.",
+      "point2Title": "Uzman Danışmanlık",
+      "point2Text": "Yatırımdan oturuma, her ihtiyaca özel rehberlik sunuyoruz.",
+      "point3Title": "Uçtan Uca Destek",
+      "point3Text": "İlk görüşmeden tapu devrine kadar yanınızdayız.",
+      "ctaLabel": "Hikayemizi Okuyun"
+    },
+    "featuredProperties": {
+      "eyebrow": "Seçkin Portföy",
+      "title": "Öne Çıkan İlanlar",
+      "subtitle": "Türkiye'nin en gözde bölgelerinden özenle seçilmiş mülkler.",
+      "cta": "Tüm İlanları Görüntüle"
+    },
+    "featuredLand": {
+      "eyebrow": "Arsa Fırsatları",
+      "title": "Yatırımlık Arsalar",
+      "subtitle": "Gelişen bölgelerde değer kazanma potansiyeli yüksek arsa seçenekleri.",
+      "cta": "Tüm Arsaları Görüntüle"
+    },
+    "latestProperties": {
+      "eyebrow": "Yeni Eklenenler",
+      "title": "Son Eklenen İlanlar",
+      "subtitle": "Portföyümüze yeni katılan mülkleri ilk siz keşfedin.",
+      "cta": "Tüm İlanları Görüntüle"
+    },
+    "whyChooseUs": {
+      "eyebrow": "Neden Biz?",
+      "title": "Sizi Doğru Karara Taşıyan Bir Ortaklık",
+      "subtitle": "Gayrimenkul yolculuğunuzun her aşamasında güvenilir, şeffaf ve sonuç odaklı bir yaklaşım sunuyoruz.",
+      "item1Title": "Yerel Uzmanlık",
+      "item1Text": "Türkiye'nin önde gelen şehirlerinde derinlemesine pazar bilgisi.",
+      "item2Title": "Şeffaf Süreç",
+      "item2Text": "Her aşamada net bilgilendirme, gizli maliyet yok.",
+      "item3Title": "Hukuki Güvence",
+      "item3Text": "Tapu ve sözleşme süreçlerinde uzman hukuk desteği.",
+      "item4Title": "Yatırım Danışmanlığı",
+      "item4Text": "Bütçenize ve hedeflerinize uygun yatırım stratejileri.",
+      "item5Title": "Çok Dilli Hizmet",
+      "item5Text": "Türkçe ve Arapça olmak üzere anadilinizde destek.",
+      "item6Title": "Satış Sonrası Destek",
+      "item6Text": "Mülk yönetimi ve kiralama konusunda sürekli destek."
+    },
+    "testimonials": {
+      "eyebrow": "Müşteri Yorumları",
+      "title": "Bize Güvenenler Ne Diyor?",
+      "subtitle": "Türkiye'de ev veya yatırım sahibi olan müşterilerimizin deneyimleri."
+    },
+    "cta": {
+      "title": "Türkiye'de Mülk Sahibi Olmaya Hazır mısınız?",
+      "subtitle": "Uzman ekibimiz size özel fırsatları bulmak için hazır. Hemen ücretsiz danışmanlık talep edin.",
+      "primary": "Ücretsiz Danışmanlık Alın",
+      "secondary": "WhatsApp'tan Yazın"
+    },
+    "faq": {
+      "eyebrow": "Sıkça Sorulan Sorular",
+      "title": "Aklınıza Takılanlar",
+      "subtitle": "Türkiye'de mülk satın alma süreciyle ilgili en çok sorulan sorular.",
+      "q1": "Yabancılar Türkiye'de mülk satın alabilir mi?",
+      "a1": "Evet, çoğu ülke vatandaşı karşılıklılık ilkesi çerçevesinde Türkiye'de gayrimenkul satın alabilir. Ekibimiz uygunluk durumunuzu değerlendirip süreci baştan sona yönetir.",
+      "q2": "Mülk satın alarak Türk vatandaşlığı alabilir miyim?",
+      "a2": "Belirli bir değerin üzerinde gayrimenkul yatırımı yapan yabancı uyruklular, Türk Vatandaşlık Programı kapsamında vatandaşlık başvurusunda bulunabilir. Size uygun seçenekleri birlikte değerlendirebiliriz.",
+      "q3": "Satın alma süreci ne kadar sürer?",
+      "a3": "Doğru mülkün belirlenmesinden tapu devrine kadar süreç genellikle birkaç hafta sürer. Süreç boyunca her adımda yanınızdayız.",
+      "q4": "Uzaktan satın alma işlemi mümkün mü?",
+      "a4": "Evet, vekâletname yoluyla Türkiye'ye gelmeden de satın alma işlemlerini güvenle tamamlayabilirsiniz. Hukuki ve lojistik tüm detayları sizin adınıza yönetiyoruz.",
+      "q5": "Satın alma sonrası destek sunuyor musunuz?",
+      "a5": "Kesinlikle. Mülk yönetimi, kiralama, tadilat ve yeniden satış konularında satış sonrası danışmanlık hizmeti sağlıyoruz."
+    }
+  },
+  "Properties": {
+    "title": "Tüm İlanlar",
+    "subtitle": "Türkiye genelinde konut ve ticari gayrimenkul portföyümüzü keşfedin.",
+    "resultsCount": "{count} ilan bulundu",
+    "filters": {
+      "title": "İlanları Filtrele",
+      "city": "Şehir",
+      "type": "Emlak Türü",
+      "status": "Durum",
+      "rooms": "Oda Sayısı",
+      "priceRange": "Fiyat Aralığı (₺)",
+      "search": "İlan veya bölge ara",
+      "apply": "Filtrele",
+      "reset": "Filtreleri Temizle",
+      "anyCity": "Tüm Şehirler",
+      "anyType": "Tüm Türler",
+      "anyStatus": "Tümü",
+      "anyRooms": "Tüm Seçenekler"
+    },
+    "types": {
+      "apartment": "Daire",
+      "villa": "Villa",
+      "residence": "Rezidans",
+      "office": "Ofis",
+      "shop": "Dükkan/Mağaza",
+      "land": "Arsa"
+    },
+    "sort": {
+      "label": "Sırala",
+      "newest": "En Yeni",
+      "priceLow": "Fiyat: Düşükten Yükseğe",
+      "priceHigh": "Fiyat: Yüksekten Düşüğe",
+      "areaLarge": "Alan: Büyükten Küçüğe"
+    }
+  },
+  "PropertyDetails": {
+    "overview": "Genel Bakış",
+    "description": "Açıklama",
+    "specifications": "Özellikler",
+    "amenities": "Olanaklar",
+    "location": "Konum",
+    "contactAgent": "Danışmana Ulaşın",
+    "shareThisProperty": "Bu İlanı Paylaş",
+    "similarProperties": "Benzer İlanlar",
+    "specs": {
+      "type": "Tür",
+      "status": "Durum",
+      "rooms": "Oda Sayısı",
+      "bathrooms": "Banyo Sayısı",
+      "area": "Brüt Alan",
+      "floor": "Kat",
+      "yearBuilt": "Yapım Yılı",
+      "city": "Şehir",
+      "district": "Bölge",
+      "price": "Fiyat"
+    },
+    "form": {
+      "title": "Bu Mülk Hakkında Bilgi Alın",
+      "subtitle": "Formu doldurun, danışmanlarımız sizi en kısa sürede arasın."
+    },
+    "askWhatsApp": "Bu ilan hakkında bilgi almak istiyorum"
+  },
+  "Land": {
+    "title": "Arsa İlanları",
+    "subtitle": "Gelişmekte olan bölgelerde yatırım değeri yüksek arsa fırsatları.",
+    "investmentTitle": "Türkiye'de Arsa Yatırımı",
+    "investmentText": "Türkiye'nin büyüyen şehirlerinde doğru konumda arsa yatırımı, orta ve uzun vadede yüksek değer artışı potansiyeli sunar. Uzman ekibimiz, imar durumu, bölge gelişim planları ve yatırım getirisi açısından size en uygun arsaları belirlemenize yardımcı olur.",
+    "specs": {
+      "area": "Yüzölçümü",
+      "zoning": "İmar Durumu",
+      "city": "Şehir",
+      "district": "Bölge",
+      "price": "Fiyat",
+      "pricePerM2": "m² Birim Fiyatı"
+    },
+    "zoningTypes": {
+      "residential": "Konut İmarlı",
+      "commercial": "Ticari İmarlı",
+      "agricultural": "Tarım Arazisi",
+      "mixed": "Karma Kullanım",
+      "tourism": "Turizm İmarlı"
+    },
+    "viewDetails": "Arsa Detaylarını Gör"
+  },
+  "About": {
+    "hero": {
+      "eyebrow": "Bizi Tanıyın",
+      "title": "Türkiye'de Güvenle Büyüyen Bir Gayrimenkul Markası",
+      "subtitle": "On yılı aşkın tecrübemizle, Türkiye'nin dört bir yanında insanlara doğru mülkü bulmaları için rehberlik ediyoruz."
+    },
+    "story": {
+      "eyebrow": "Hikayemiz",
+      "title": "Küçük Bir Ofisten Güvenilir Bir Markaya",
+      "paragraph1": "Anadolu Gayrimenkul, İstanbul'da küçük bir ofiste, Türkiye'de mülk sahibi olmak isteyen herkese şeffaf ve dürüst bir hizmet sunma vizyonuyla kuruldu.",
+      "paragraph2": "Bugün; konut, ticari, arsa ve yatırım gayrimenkulü alanlarında geniş bir portföy ve deneyimli bir ekiple, yurt içinden ve yurt dışından binlerce müşteriye hizmet veriyoruz.",
+      "paragraph3": "Başarımızın temelinde, müşterilerimizle kurduğumuz uzun vadeli güven ilişkisi ve her işlemde gösterdiğimiz titizlik yatıyor."
+    },
+    "missionVision": {
+      "missionTitle": "Misyonumuz",
+      "missionText": "Türkiye'de mülk sahibi olmak isteyen herkese; şeffaf, güvenilir ve kişiye özel danışmanlık hizmeti sunarak doğru kararı vermelerine yardımcı olmak.",
+      "visionTitle": "Vizyonumuz",
+      "visionText": "Türkiye'nin yerel ve uluslararası yatırımcılar için en güvenilir gayrimenkul danışmanlık markası olmak."
+    },
+    "values": {
+      "title": "Değerlerimiz",
+      "value1Title": "Güven",
+      "value1Text": "Her ilişkimizin temelinde dürüstlük ve şeffaflık vardır.",
+      "value2Title": "Uzmanlık",
+      "value2Text": "Yerel pazarı yakından takip eden, sürekli gelişen bir ekip.",
+      "value3Title": "Müşteri Odaklılık",
+      "value3Text": "Her müşterinin ihtiyacına özel çözümler sunarız.",
+      "value4Title": "Sürekli Gelişim",
+      "value4Text": "Sektördeki en güncel uygulamaları takip eder, kendimizi geliştiririz."
+    },
+    "team": {
+      "eyebrow": "Ekibimiz",
+      "title": "Sizinle Çalışmaktan Mutluluk Duyacak Uzmanlar",
+      "subtitle": "Deneyimli danışmanlarımız, gayrimenkul yolculuğunuzun her adımında yanınızda."
+    }
+  },
+  "Services": {
+    "hero": {
+      "eyebrow": "Hizmetlerimiz",
+      "title": "Gayrimenkul Yolculuğunuzun Her Adımında Yanınızdayız",
+      "subtitle": "Satıştan yatırım danışmanlığına, mülk yönetiminden hukuki desteğe kadar kapsamlı hizmetler sunuyoruz."
+    },
+    "items": {
+      "sales": {
+        "title": "Konut ve Ticari Satış",
+        "text": "Daire, villa, ofis ve mağaza gibi konut ve ticari mülklerin alım satımında uçtan uca danışmanlık sağlıyoruz. İhtiyaçlarınıza en uygun seçenekleri sizin için belirliyoruz."
+      },
+      "land": {
+        "title": "Arsa Satışı",
+        "text": "Gelişen bölgelerde imar durumu netleşmiş, yatırım potansiyeli yüksek arsaları sizin için araştırıyor ve değerlendiriyoruz."
+      },
+      "investment": {
+        "title": "Gayrimenkul Yatırım Danışmanlığı",
+        "text": "Bütçenize, hedeflerinize ve risk toleransınıza uygun yatırım stratejileri geliştiriyor; getiri potansiyeli yüksek fırsatları sunuyoruz."
+      },
+      "management": {
+        "title": "Mülk Yönetimi",
+        "text": "Kiralama, bakım, tahsilat ve hukuki takip dahil olmak üzere mülkünüzü sizin adınıza eksiksiz yönetiyoruz."
+      },
+      "legal": {
+        "title": "Hukuki Danışmanlık ve Tapu İşlemleri",
+        "text": "Sözleşme hazırlığından tapu devrine kadar tüm hukuki süreçlerde uzman hukuk ekibimizle yanınızdayız."
+      },
+      "citizenship": {
+        "title": "Yatırım Yoluyla Vatandaşlık Danışmanlığı",
+        "text": "Türk Vatandaşlık Programı kapsamında uygunluk değerlendirmesi ve başvuru süreci konusunda rehberlik sağlıyoruz."
+      }
+    },
+    "process": {
+      "title": "Çalışma Sürecimiz",
+      "subtitle": "Basit, şeffaf ve sonuç odaklı bir süreç ile hayalinizdeki mülke ulaşın.",
+      "step1Title": "Görüşme ve İhtiyaç Analizi",
+      "step1Text": "Beklentilerinizi ve bütçenizi birlikte değerlendiriyoruz.",
+      "step2Title": "Seçenek Sunumu",
+      "step2Text": "İhtiyaçlarınıza en uygun ilanları sizin için derliyoruz.",
+      "step3Title": "Yerinde İnceleme",
+      "step3Text": "Beğendiğiniz mülkleri birlikte yerinde inceliyoruz.",
+      "step4Title": "Sözleşme ve Tapu",
+      "step4Text": "Hukuki süreçleri sizin adınıza eksiksiz yönetiyoruz.",
+      "step5Title": "Teslim ve Sonrası",
+      "step5Text": "Teslim sonrası mülk yönetimi konusunda da destek sağlıyoruz."
+    }
+  },
+  "Blog": {
+    "title": "Blog ve Haberler",
+    "subtitle": "Türkiye gayrimenkul piyasasına dair haberler, yatırım rehberleri ve uzman görüşleri.",
+    "readTime": "{minutes} dk okuma",
+    "publishedOn": "Yayın tarihi",
+    "relatedPosts": "Benzer Yazılar",
+    "categories": {
+      "news": "Haberler",
+      "investment": "Yatırım",
+      "market": "Piyasa Analizi",
+      "guide": "Rehber"
+    }
+  },
+  "Contact": {
+    "hero": {
+      "eyebrow": "İletişim",
+      "title": "Sizden Haber Almak İsteriz",
+      "subtitle": "Sorularınız için bize ulaşın; uzman ekibimiz en kısa sürede sizinle iletişime geçsin."
+    },
+    "form": {
+      "title": "Bize Mesaj Gönderin",
+      "subtitle": "Aşağıdaki formu doldurun, ekibimiz 24 saat içinde size dönüş yapsın."
+    },
+    "info": {
+      "title": "İletişim Bilgilerimiz",
+      "officeTitle": "Ofisimiz",
+      "address": "Levent Mahallesi, Büyükdere Caddesi No:201, Şişli, İstanbul, Türkiye",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-posta",
+      "hoursLabel": "Çalışma Saatleri",
+      "hoursValue": "Pazartesi – Cumartesi: 09:00 – 19:00",
+      "mapTitle": "Bizi Haritada Bulun"
+    }
+  },
+  "Footer": {
+    "description": "Türkiye genelinde konut, ticari, arsa ve yatırım gayrimenkulü alanında güvenilir danışmanlık hizmeti.",
+    "quickLinks": "Hızlı Bağlantılar",
+    "ourServices": "Hizmetlerimiz",
+    "contactInfo": "İletişim Bilgileri",
+    "newsletterTitle": "Bültenimize Abone Olun",
+    "newsletterText": "Yeni ilanlar ve yatırım fırsatlarından ilk siz haberdar olun.",
+    "newsletterPlaceholder": "E-posta adresiniz",
+    "newsletterButton": "Abone Ol",
+    "rights": "Tüm hakları saklıdır.",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfService": "Kullanım Şartları"
+  }
+}

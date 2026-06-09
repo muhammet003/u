@@ -1,0 +1,10 @@
+nav http://localhost:3001/tr
+wait-for text=Anadolu
+screenshot
+nav http://localhost:3001/ar
+wait-for text=الأناضول
+screenshot
+nav http://localhost:3001/tr/properties
+wait-for text=İlanlar
+screenshot
+console --errors

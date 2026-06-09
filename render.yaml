@@ -1,0 +1,10 @@
+services:
+  - type: web_service
+    name: real-estate-tr
+    env: node
+    plan: starter
+    branch: main
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
