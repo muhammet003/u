@@ -2,7 +2,6 @@
 
 import * as React from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ArrowRight, ArrowLeft, Search } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -31,12 +30,7 @@ export function Hero() {
       </div>
 
       <Container className="relative flex min-h-[88vh] flex-col justify-center gap-10 py-28">
-        <motion.div
-          initial={{ opacity: 0, y: 28 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: "easeOut" }}
-          className="max-w-2xl"
-        >
+        <div className="max-w-2xl">
           <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-gold">
             {t("eyebrow")}
           </span>
@@ -63,12 +57,9 @@ export function Hero() {
               {t("ctaSecondary")}
             </Link>
           </div>
-        </motion.div>
+        </div>
 
-        <motion.form
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.15, ease: "easeOut" }}
+        <form
           onSubmit={(e) => e.preventDefault()}
           className="flex w-full max-w-2xl items-center gap-2 rounded-full border border-white/15 bg-white/10 p-2 backdrop-blur-md"
         >
@@ -86,14 +77,9 @@ export function Hero() {
           >
             {t("ctaPrimary")}
           </Link>
-        </motion.form>
+        </form>
 
-        <motion.dl
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
-          className="grid grid-cols-2 gap-6 border-t border-white/10 pt-8 sm:grid-cols-4"
-        >
+        <dl className="grid grid-cols-2 gap-6 border-t border-white/10 pt-8 sm:grid-cols-4">
           {stats.map((stat) => (
             <div key={stat}>
               <dt className="text-2xl font-bold text-gold sm:text-3xl">{t(`${stat}Value`)}</dt>
@@ -102,7 +88,7 @@ export function Hero() {
               </dd>
             </div>
           ))}
-        </motion.dl>
+        </dl>
       </Container>
     </section>
   );

@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ShieldCheck, Compass, Handshake, ArrowRight, ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -22,13 +21,7 @@ export function Intro() {
   return (
     <section className="py-20 sm:py-28">
       <Container className="grid items-center gap-14 lg:grid-cols-2">
-        <motion.div
-          initial={{ opacity: 0, x: -24 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="relative"
-        >
+        <div className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-3xl">
             <Image
               src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1400&auto=format&fit=crop"
@@ -42,14 +35,9 @@ export function Intro() {
             <p className="text-3xl font-bold text-gold">{tHero("stat1Value")}</p>
             <p className="mt-1 text-sm text-foreground/60">{tHero("stat1Label")}</p>
           </div>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, x: 24 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6, ease: "easeOut", delay: 0.1 }}
-        >
+        <div>
           <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-gold">
             <span className="h-px w-8 bg-gold" aria-hidden />
             {t("eyebrow")}
@@ -78,7 +66,7 @@ export function Intro() {
             <ArrowRight className="h-4 w-4 rtl:hidden" />
             <ArrowLeft className="hidden h-4 w-4 rtl:inline-block" />
           </Link>
-        </motion.div>
+        </div>
       </Container>
     </section>
   );

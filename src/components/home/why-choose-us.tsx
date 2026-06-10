@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import {
   MapPinned,
@@ -37,13 +36,9 @@ export function WhyChooseUs() {
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map(({ key, icon: Icon }, index) => (
-            <motion.div
+          {items.map(({ key, icon: Icon }) => (
+            <div
               key={key}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.5, delay: index * 0.07, ease: "easeOut" }}
               className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-colors hover:border-gold/40"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-gold/15 text-gold">
@@ -51,7 +46,7 @@ export function WhyChooseUs() {
               </span>
               <h3 className="mt-5 text-lg font-semibold text-white">{t(`${key}Title`)}</h3>
               <p className="mt-2 text-sm leading-relaxed text-white/60">{t(`${key}Text`)}</p>
-            </motion.div>
+            </div>
           ))}
         </div>
       </Container>

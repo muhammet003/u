@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ArrowRight, ArrowLeft, MessageCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -26,13 +25,7 @@ export function CTASection() {
       </div>
 
       <Container>
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6, ease: "easeOut" }}
-          className="mx-auto max-w-2xl text-center text-white"
-        >
+        <div className="mx-auto max-w-2xl text-center text-white">
           <h2 className="text-balance text-3xl font-bold tracking-tight sm:text-4xl">{t("title")}</h2>
           <p className="mt-4 text-base leading-relaxed text-white/70">{t("subtitle")}</p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -54,7 +47,7 @@ export function CTASection() {
               {t("secondary")}
             </a>
           </div>
-        </motion.div>
+        </div>
       </Container>
     </section>
   );

@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ArrowRight, ArrowLeft } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -41,19 +40,13 @@ export function PropertyShowcase(
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item, index) => (
-            <motion.div
-              key={item.id}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.5, delay: index * 0.08, ease: "easeOut" }}
-            >
+            <div key={item.id}>
               {kind === "property" ? (
                 <PropertyCard property={item as Property} index={index} />
               ) : (
                 <LandCard land={item as LandListing} index={index} />
               )}
-            </motion.div>
+            </div>
           ))}
         </div>
       </Container>
