@@ -36,11 +36,10 @@ export default async function HomePage({
 
   const t = await getTranslations({ locale, namespace: "Home.faq" });
   const faqKeys = ["q1", "q2", "q3", "q4", "q5"] as const;
-  const faqItems = faqKeys.map((key, index) => ({
-    question: t(q${index + 1} as "q1"),
-    answer: t(a${index + 1} as "a1"),
+  const faqItems = faqKeys.map((key) => ({
+    question: t(key as "q1"),
+    answer: t(key.replace("q", "a") as "a1"),
   }));
-
   const featuredProperties = getFeaturedProperties();
   const featuredLand = getFeaturedLand();
   const latestProperties = getLatestProperties(6);
